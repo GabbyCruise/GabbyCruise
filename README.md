@@ -1,13 +1,18 @@
 ## Hi there 👋
 
-:+1: I am an experienced and curious full-stack software engineer based in West Africa.<br>
-     My proficiency cut across Backends, API services & integrations, frontends, DevOps, UI/UX designs, project documentation, etc.<br>
-     I have excellent command & proficiency in spoken and written English<br>
-     Can easily fit into a team, lead a team, and self-manage on projects.<br>
-     I'm committed to maintaining high-quality technical skills with up-to-date industry knowledge and standards.
+Welcome to my GitHub space!
 
+I'm a curious, quality-driven **Senior Software Engineer and Technical Lead** with nearly a decade of experience designing, building, and delivering software across diverse industries and product environments.
 
-- 🔭 Working on multiple frontends, backends, & api live projects
-- 🌱 I’m currently expanding my knowledge of JavaScript, databases, cloud storage technologies, cybersecurity, Artificial Intelligence & Robotics.
-- 👯 looking to collaborate on interesting open source projects
+My experience spans the full software development lifecycle, from **software architecture and backend engineering to frontend development, API design and integrations, databases, cloud infrastructure, DevOps, testing, and system optimisation**.
 
+I'm passionate about solving complex engineering problems, building secure and scalable systems, and creating software that delivers meaningful real-world impact. I value clean code, thoughtful technical decisions, continuous learning, and collaborative teams where knowledge-sharing and engineering quality matter.
+
+I enjoy working independently, collaborating across teams, mentoring developers, and leading engineering initiatives from concept through production.
+
+- 🔭 **Currently working on:** Distributed applications, backend services, frontend platforms, cloud infrastructure, and scalable software architectures.
+- 🌱 **Continuously learning:** Cloud technologies, cybersecurity, artificial intelligence, emerging software engineering practices, and system design.
+- 👯 **Open to collaborating on:** Interesting open-source projects, meaningful products, and challenging engineering problems.
+- 💡 **Engineering philosophy:** Understand the problem, get the fundamentals right, build with quality, and prioritise impact over output.
+
+Always curious. Always learning. Always building.
